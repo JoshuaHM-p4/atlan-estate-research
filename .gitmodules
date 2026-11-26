@@ -1,0 +1,3 @@
+[submodule "atlan"]
+	path = atlan
+	url = https://github.com/Axon-Enjin/atlan.git

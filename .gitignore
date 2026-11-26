@@ -1,6 +1,8 @@
-# Publish research artifacts only; keep the independent product checkout local.
+# Publish research artifacts and the pinned product submodule.
 /*
 !/.gitignore
+!/.gitmodules
+!/atlan/
 !/research_context/
 !/research-alignment/
 
