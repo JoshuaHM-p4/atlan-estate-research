@@ -1,0 +1,12 @@
+# Publish research artifacts only; keep the independent product checkout local.
+/*
+!/.gitignore
+!/research_context/
+!/research-alignment/
+
+# Never publish local credentials or generated Python caches.
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+**/__pycache__/
