@@ -2,9 +2,11 @@
 /*
 !/.gitignore
 !/.gitmodules
+!/README.md
 !/atlan/
 !/research_context/
 !/research-alignment/
+!/research-final/
 
 # Never publish local credentials or generated Python caches.
 **/.env
