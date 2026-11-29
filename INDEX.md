@@ -27,5 +27,6 @@ The research register contains 2 desk-resolved, 32 partial, 6 external-blocked a
 - [Historical archive index](archive/README.md): original report, dataset/workbook/corridor evidence and the earlier repository audit, preserved for traceability.
 - [Product submodule](https://github.com/Axon-Enjin/atlan/tree/1878f70b55f12a0503f679d4e4895b32e278abb4): executable implementation at the verified product revision. Local path: `atlan/`.
 - [Agent handoff](AGENTS.md): working rules for assistants. [Claude handoff](CLAUDE.md) references the same instructions.
+- [Research presentation (PowerPoint)](presentation/Atlan%20Estate%20Research%20Report.pptx), [PDF preview](presentation/Atlan%20Estate%20Research%20Report.pdf) and [revised slide plan](presentation/revised-plan.md): stakeholder summary and proposed team assignments. Install the [licensed typefaces](presentation/Atlan%20typefaces.zip) for the editable deck. The presentation does not supersede the final research package.
 
 Canonical research repository: [Axon-Enjin/atlan-estate-research](https://github.com/Axon-Enjin/atlan-estate-research). The final package cites the historical research revision `a9335833906cdbbd4fc628439fe7ac701ab2a2f5` and product revision `1878f70b55f12a0503f679d4e4895b32e278abb4`. Neither changes when the archive moves or a new research commit is created.

@@ -9,6 +9,13 @@
 !/AGENTS.md
 !/CLAUDE.md
 !/research-final/
+!/presentation/
+/presentation/*
+!/presentation/Atlan Estate Research Report.pptx
+!/presentation/Atlan Estate Research Report.pdf
+!/presentation/Atlan typefaces.zip
+!/presentation/revised-plan.md
+!/presentation/build.cjs
 
 # Never publish local credentials or generated Python caches.
 **/.env

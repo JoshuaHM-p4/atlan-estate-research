@@ -14,6 +14,7 @@ Start with [`INDEX.md`](INDEX.md). The current working research package is [`res
 | [`atlan/`](https://github.com/Axon-Enjin/atlan/tree/1878f70b55f12a0503f679d4e4895b32e278abb4) | Private product Git submodule, pinned for code evidence; source is not copied into this research repository |
 | [`INDEX.md`](INDEX.md) | Research navigation and priority order |
 | [`AGENTS.md`](AGENTS.md) / [`CLAUDE.md`](CLAUDE.md) | Instructions for research and development assistants |
+| [`presentation/`](presentation/revised-plan.md) | Current stakeholder presentation, editable PowerPoint, PDF preview, typeface bundle and slide source; research-final remains authoritative |
 
 **Verified product baseline:** `1878f70b55f12a0503f679d4e4895b32e278abb4` (tree `8da4e023e9b2a2db8f9b603466c041fc2937b75d`). The local submodule matches this revision; integration does not update its pointer or source. Research commit `a9335833906cdbbd4fc628439fe7ac701ab2a2f5` is the supplied final package's historical research baseline, not a moving reference to the newest integration commit.
 
