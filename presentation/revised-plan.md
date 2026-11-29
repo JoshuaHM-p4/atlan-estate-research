@@ -354,7 +354,26 @@ A concise method comparison table with one icon per approach. Distinguish eviden
 ### Notes
 Engineering and analytics methods M09/M10/M12 and the final research report. Start with explainable geometry and deterministic calculations, then use domain physics when the corresponding boundary conditions and calibration evidence are available. Trained statistical or machine learning models require representative labels, leakage controls, independent site/time holdouts and a demonstrated improvement over a baseline. Optimization can search only reviewed feasible alternatives. Language models are optional assistants to retrieval and explanation; they must not invent engineering inputs or act as professional decision makers. The research does not establish a calibrated ML model, autonomous approval or new platform dependency.
 
-## Slide 22 | Proposed design
+## Slide 22 | Analytical methods
+
+### Heading
+Analytics across five aspects
+
+### Visual
+Five-row, five-column comparison table. Visible subtitle: Proposed analytical capabilities.
+
+| Aspect | Descriptive | Diagnostic | Predictive | Prescriptive |
+|---|---|---|---|---|
+| Behavioral | Travel patterns | Congestion causes | Future trips | Improve accessibility |
+| Societal | Population | Service shortages | Housing demand | Improve service distribution |
+| Environmental | Existing hazards | Risk factors | Future runoff | Recommend suitable layouts |
+| Ecological | Vegetation cover | Habitat loss | Land-cover changes | Preserve sensitive areas |
+| Economic | Property costs | Cost drivers | Financial returns | Compare investments |
+
+### Notes
+This matrix describes proposed analytical capabilities, not completed simulations. The final research register RE-21/22/34/35/36 and methods M10/M11 address mobility, population and demand evidence; behavioral calibration and societal impact need further research. RE-03/04/06/08/09/13/16/26/27/28 and methods M01-M05 cover natural hazards, physical conditions, earthworks and infrastructure. RE-07/17/18/25 address water, vegetation, land cover and agricultural land; these are screening evidence, not biodiversity or habitat assessments. Habitat loss and fragmentation, ecosystem health and community access, affordability and displacement are proposed research extensions. RE-31/32/33/38 and methods M05/M07/M08 address costs, valuation and cash flow. Real-property inputs, measured outcomes, professional review and independent validation remain necessary. Use transparent trade-offs rather than an arbitrary combined score.
+
+## Slide 23 | Proposed design
 
 ### Heading
 Proposed system design
@@ -372,7 +391,7 @@ Four-stage architecture flow, with retained capabilities and proposed changes cl
 ### Notes
 System architecture alignment, proposed extension table; engineering methods M09/M16; current product revision specified in the final research report. Preserve Next.js, React, TypeScript, PostgreSQL, Cesium, MapLibre and SVG. Add prepared GIS package validation, explicit horizontal/vertical reference, authorized evidence versions and permissions, reviewed parcel rules, independent exact calculations and output traceability. No new database, game engine or commercial dependency is necessary initially. Supported semantic IFC, calibrated drainage and network models, and optional LLM explanation follow appropriate validation and rights gates. AI may retrieve approved sources and explain verified deterministic outputs; it cannot fabricate inputs or professional decisions. Shared private intake requires identity and access controls before actual records enter the service.
 
-## Slide 23 | Findings and actions
+## Slide 24 | Findings and actions
 
 ### Heading
 Research findings and remaining gaps
@@ -390,7 +409,7 @@ Three figures for research coverage (44 requirements, 151 source records, 15 acc
 ### Notes
 Final research report section 1; pending research register; source register and original acceptance catalogue. The two narrow resolutions concern DSM suitability and slope computation methods only. The 44 rows and 151 records are traceable research deliverables, not datasets acquired or product features implemented; no release gate has passed. The major gaps are authorized parcel, survey, applicable zoning and hazards, utility capacity, architect concepts and quantities/rates; asset rights; customer workflow discovery; independent engineering and finance validation. The research has identified a defensible acquisition and methods roadmap, not completed field studies or commercial permission.
 
-## Slide 24 | Findings and actions
+## Slide 25 | Findings and actions
 
 ### Heading
 Research and project coordination
@@ -407,7 +426,7 @@ Dark conclusion, first of two assignment slides. Each owner has concrete tasks a
 ### Notes
 These are proposed next assignments, not completed work. Joshua produces four method sheets describing the evidence required, appropriate analytical method, units, expected result, limits and validation. The cut/fill and cost figures are the documented numerical fixtures in AC-05 and AC-06, not actual property quantities or local rates. Russel can shortlist and check the terms for candidate sources immediately; exact property coverage must wait for Jerico's authorized location. LRA, NAMRIA and PAGASA requests are drafts only, to send through approved channels after scope and permission are confirmed. Yushin maintains the shared tracker, records decisions and review outcomes, and coordinates dependencies and due dates with each owner.
 
-## Slide 25 | Findings and actions
+## Slide 26 | Findings and actions
 
 ### Heading
 Development, design and business

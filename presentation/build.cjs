@@ -363,9 +363,15 @@ workflow(16,['utility','doc','chart','check','city']);
   const s=slide(21);
   matrix(s,rows(21),{widths:[3.50,4.13,4.47],rowH:.87,fontSize:18,y:1.80,icons:['layers','network','chart','compare','search']});
 }
-// 22. An incremental proposed architecture; no internal mechanics in subheaders.
+// 22. Cross-aspect analytical capabilities, not completed simulations.
 {
-  const s=slide(22,'Chapter'), d=rows(22).slice(1), icons=['folder','map','chart','compare'];
+  const s=slide(22);
+  text(s,'Proposed analytical capabilities',.73,1.58,11.9,.38,{fontSize:19,color:muted});
+  matrix(s,rows(22),{widths:[2.10,2.43,2.43,2.44,2.65],rowH:.85,fontSize:18,y:2.12});
+}
+// 23. An incremental proposed architecture; no internal mechanics in subheaders.
+{
+  const s=slide(23,'Chapter'), d=rows(23).slice(1), icons=['folder','map','chart','compare'];
   s.addImage({data:raster(fs.readFileSync(asset('web/src/app/icon.svg'),'utf8')),x:11.81,y:.63,w:.68,h:.68,altText:'ATLAN mark',objectName:'ATLAN mark'});
   d.forEach(([layer,keep,add],i)=>{
     const x=.64+i*3.13;
@@ -380,20 +386,20 @@ workflow(16,['utility','doc','chart','check','city']);
   });
   text(s,'Keep Next.js, React, TypeScript, PostgreSQL, Cesium, MapLibre and SVG.',.76,6.79,11.88,.28,{fontSize:15,color:muted});
 }
-// 23. Research status is not implementation or validation progress.
+// 24. Research status is not implementation or validation progress.
 {
-  const s=slide(23);
+  const s=slide(24);
   [['44','Requirements'],['151','Source records'],['15','Acceptance criteria']].forEach(([value,label],i)=>{
     const x=.70+i*4.20;
     text(s,value,x,1.62,1.15,.78,{fontFace:'+mj-lt',fontSize:52,color:forest});
     text(s,label,x+1.30,1.72,2.70,.58,{fontSize:19,bold:true});
   });
-  const d=rows(23).slice(1).reverse();
+  const d=rows(24).slice(1).reverse();
   s.addChart(pres.ChartType.bar,[{name:'Requirements',labels:d.map(r=>r[0]),values:d.map(r=>Number(r[1]))}],chartOptions(.64,2.61,7.49,4.14,'Research status',['AAB3A7',hex.dk2,'809582',hex.accent1],44,11,{barDir:'bar',barGapWidthPct:72,catAxisLabelFontSize:14,valAxisLabelFontSize:12,dataLabelFontSize:14,titleFontSize:18,layout:{x:.46,y:.14,w:.49,h:.78}}));
   const gaps=[['folder','Site evidence','Authorized property, survey, design and local costs'],['search','Engineering validation','Independent quantities and constraint review'],['pin','Customer workflow','Interviews and real project observation']];
   gaps.forEach(([ic,title,desc],i)=>rowItem(s,ic,title,desc,8.40,2.78+i*1.25,4.24));
 }
-// 24-25. Named work packages with examples that can be handed to the team.
+// 25-26. Named work packages with examples that can be handed to the team.
 function teamAssignments(n) {
   const s=slide(n,'Conclusion');
   const [headers,...body]=rows(n);
@@ -410,8 +416,8 @@ function teamAssignments(n) {
     if(i<body.length-1)line(s,.65,y+rowH-.03,12.68,y+rowH-.03,C.accent5,false,.55);
   });
 }
-teamAssignments(24);
 teamAssignments(25);
+teamAssignments(26);
 
 (async () => {
   await pres.writeFile({fileName:out});
