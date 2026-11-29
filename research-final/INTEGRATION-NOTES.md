@@ -136,3 +136,7 @@ The offline final research integration integrity check passed on the integration
 | Publication scope / credential scan | 11 intended research/documentation files; no selected credential patterns found |
 
 The scan is pattern-based, not a universal secret detector. External HTTP availability/rights, raw dataset quality, product runtime/build/tests and professional release gates were not validated. Final candidate-diff review and branch push are separate publication steps; they do not upgrade these evidence boundaries.
+
+## Archive relocation and ownership update (2026-11-29)
+
+The research repository has transferred to `Axon-Enjin/atlan-estate-research`; the destination repository was verified private and both the historical `main` baseline and research branch were found. The five context artifacts and twelve alignment artifacts have moved to [`archive/`](../archive/README.md) without rewriting their historical contents. Live local links point to their new locations. Pinned research-repository citations retain their original commit, file paths and blob identities; only their GitHub repository owner in the URL has changed. Historical access claims, publisher metadata and verification dates remain as recorded. This relocation changes no research conclusion, ID, access grade, license assessment or product commit.

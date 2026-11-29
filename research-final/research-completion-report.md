@@ -6,6 +6,8 @@
 
 **Current handoff access:** Main observed the research repository as **PRIVATE** via `gh repo view` on 2026-11-28; authenticated access is required. Section 2's supplied `public/main` description is retained only as a historical access claim, not an independently established statement of its prior visibility or its current access class.
 
+**Archive and ownership update (2026-11-29):** the research repository moved to [Axon-Enjin/atlan-estate-research](https://github.com/Axon-Enjin/atlan-estate-research), verified private at the transfer check. The historical context and alignment files now live under [`archive/`](../archive/README.md). The original research baseline, access history, evidence and product commit remain unchanged.
+
 ## 1. Executive result
 
 Both research and product repository read access confirmed. All 44 requirements received direct, commit-pinned code evidence and an independent implementation-status field. The original audit commit exactly matches product main. All 44 original RE-/X- IDs (38 dataset rows and six cross-cutting requirements) are represented exactly once, with original research priority, alignment delivery stage, original AC IDs, blocker links, prior temporary task crosswalk, new evidence, dependencies and roles. All 31 historical T tasks map into this register; T31 audit traceability is closed, not the X-02 technical data-lifecycle gap. Original stages/IDs are preserved; no repository change, commit, purchase, official request, interview, field visit, professional approval or implementation test occurred. No property or commercial permission was invented.

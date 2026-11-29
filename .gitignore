@@ -4,8 +4,10 @@
 !/.gitmodules
 !/README.md
 !/atlan/
-!/research_context/
-!/research-alignment/
+!/archive/
+!/INDEX.md
+!/AGENTS.md
+!/CLAUDE.md
 !/research-final/
 
 # Never publish local credentials or generated Python caches.

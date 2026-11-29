@@ -2,7 +2,7 @@
 
 **Purpose:** turn verified research into bounded work without confusing software readiness with real-property readiness. No product work, acquisition, professional approval or agency contact is performed by this handoff. Owners are proposed **roles**, not assigned or notified people.
 
-Baseline: product `1878f70b55f12a0503f679d4e4895b32e278abb4`. Use the [44-row register](pending-research-register.csv) and [151-source register](verified-source-and-access-register.csv) as the detailed evidence chain. Original [blockers/decisions](../research-alignment/09-blockers-and-open-decisions.md) and [15 acceptance criteria](../research-alignment/10-validation-and-acceptance-criteria.md) retain their IDs. A static code observation is a reason to write a focused fixture, not a claim a runtime defect was reproduced.
+Baseline: product `1878f70b55f12a0503f679d4e4895b32e278abb4`. Use the [44-row register](pending-research-register.csv) and [151-source register](verified-source-and-access-register.csv) as the detailed evidence chain. Original [blockers/decisions](../archive/research-alignment/09-blockers-and-open-decisions.md) and [15 acceptance criteria](../archive/research-alignment/10-validation-and-acceptance-criteria.md) retain their IDs. A static code observation is a reason to write a focused fixture, not a claim a runtime defect was reproduced.
 
 ## 1. Next five implementation tasks — safe without private property data
 

@@ -2,16 +2,18 @@
 
 Repository-aware research for **property development, architectural planning, engineering constraints and transparent scenario comparison**. This is the research repository, not the product implementation or a professional engineering approval system.
 
-The current working research package is [`research-final/`](research-final/README.md). Its final findings supersede provisional/reconciled packages and the earlier alignment recommendations where they differ. Original context and alignment remain unchanged as historical evidence. Industrial traffic-first and franchise studies are historical scope, not the current Estate delivery objective.
+Start with [`INDEX.md`](INDEX.md). The current working research package is [`research-final/`](research-final/README.md). Its final findings supersede provisional/reconciled packages and earlier alignment recommendations where they differ. Original context and alignment are preserved under [`archive/`](archive/README.md) as historical evidence. Industrial traffic-first and franchise studies are historical scope, not the current Estate delivery objective.
 
 ## Repository structure and authority
 
 | Path | Purpose / status |
 |---|---|
 | [`research-final/`](research-final/README.md) | Six supplied final deliverables, source/requirement registers, integration notes and continuation handoff; current research entry point |
-| [`research-alignment/`](research-alignment/00-executive-summary.md) | Original repository-aware audit and 15 acceptance criteria; historical baseline and stable ID definitions, not proof that recommendations were implemented |
-| [`research_context/`](research_context/) | Five original consolidated report/workbook/presentation/CSV evidence artifacts; preserve provenance and original caveats |
+| [`archive/research-alignment/`](archive/research-alignment/00-executive-summary.md) | Original repository-aware audit and 15 acceptance criteria; historical baseline and stable ID definitions, not proof that recommendations were implemented |
+| [`archive/research_context/`](archive/research_context/) | Five original consolidated report/workbook/presentation/CSV evidence artifacts; preserve provenance and original caveats |
 | [`atlan/`](https://github.com/Axon-Enjin/atlan/tree/1878f70b55f12a0503f679d4e4895b32e278abb4) | Private product Git submodule, pinned for code evidence; source is not copied into this research repository |
+| [`INDEX.md`](INDEX.md) | Research navigation and priority order |
+| [`AGENTS.md`](AGENTS.md) / [`CLAUDE.md`](CLAUDE.md) | Instructions for research and development assistants |
 
 **Verified product baseline:** `1878f70b55f12a0503f679d4e4895b32e278abb4` (tree `8da4e023e9b2a2db8f9b603466c041fc2937b75d`). The local submodule matches this revision; integration does not update its pointer or source. Research commit `a9335833906cdbbd4fc628439fe7ac701ab2a2f5` is the supplied final package's historical research baseline, not a moving reference to the newest integration commit.
 
@@ -54,12 +56,12 @@ Preserve the existing stack. GIS and explicit engineering/financial calculations
 2. Final [completion report](research-final/research-completion-report.md).
 3. [Requirement register](research-final/pending-research-register.csv), alongside the [source register](research-final/verified-source-and-access-register.csv).
 4. [Licensing/regulation](research-final/licensing-and-regulatory-findings.md), [engineering/analytics methods](research-final/engineering-and-analytics-methods.md) and [unsent acquisition/validation requests](research-final/acquisition-and-validation-requests.md).
-5. [Original acceptance criteria](research-alignment/10-validation-and-acceptance-criteria.md), [continuation handoff](research-final/NEXT-ACTIONS.md) and [integration corrections/validation](research-final/INTEGRATION-NOTES.md).
+5. [Original acceptance criteria](archive/research-alignment/10-validation-and-acceptance-criteria.md), [continuation handoff](research-final/NEXT-ACTIONS.md) and [integration corrections/validation](research-final/INTEGRATION-NOTES.md).
 6. Historical alignment/context only when tracing an earlier claim, scope decision or evidence origin.
 
 ## Access and contribution boundary
 
-The research repository and product repository currently require authorized access. Reading the research files does not require initializing the product submodule. To inspect the pinned product with appropriate permission:
+The [research repository](https://github.com/Axon-Enjin/atlan-estate-research) and product repository currently require authorized access. Reading the research files does not require initializing the product submodule. To inspect the pinned product with appropriate permission:
 
 ```sh
 git submodule update --init atlan

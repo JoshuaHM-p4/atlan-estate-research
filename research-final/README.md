@@ -1,6 +1,6 @@
 # Final Atlan Estate research package
 
-**Current research handoff.** The six supplied final deliverables below supersede earlier provisional/reconciled packages. Historical [`research_context/`](../research_context/) and [`research-alignment/`](../research-alignment/) remain preserved and supply stable original requirements, blocker definitions and acceptance criteria.
+**Current research handoff.** The six supplied final deliverables below supersede earlier provisional/reconciled packages. Historical [`research_context/`](../archive/research_context/) and [`research-alignment/`](../archive/research-alignment/) are preserved under the archive and supply stable original requirements, blocker definitions and acceptance criteria. Start with the [repository index](../INDEX.md) for the priority order.
 
 **Product evidence baseline:** `1878f70b55f12a0503f679d4e4895b32e278abb4`; local pinned submodule matches. **Historical research baseline cited by the supplied package:** `a9335833906cdbbd4fc628439fe7ac701ab2a2f5`. New integration commits do not retroactively change those source records.
 
@@ -20,9 +20,10 @@ Integration additions: [NEXT-ACTIONS.md](NEXT-ACTIONS.md) separates safe softwar
 ## IDs and resolution rules
 
 - Requirements: `RE-01–RE-38` plus `X-01–X-06`; the 31 historical `T01–T31` task labels are crosswalks, not extra requirements.
-- Acceptance: `AC-01–AC-15` remain defined by the original [acceptance catalogue](../research-alignment/10-validation-and-acceptance-criteria.md). Mappings are preserved per requirement; no gate is marked passed.
-- Blockers/decisions: `B-00–B-14` and `O-01–O-12` refer to the original [alignment register](../research-alignment/09-blockers-and-open-decisions.md), not similarly numbered historical workbook blockers.
+- Acceptance: `AC-01–AC-15` remain defined by the original [acceptance catalogue](../archive/research-alignment/10-validation-and-acceptance-criteria.md). Mappings are preserved per requirement; no gate is marked passed.
+- Blockers/decisions: `B-00–B-14` and `O-01–O-12` refer to the original [alignment register](../archive/research-alignment/09-blockers-and-open-decisions.md), not similarly numbered historical workbook blockers.
 - Source register: `S01–S69` external references, `A00–A16` prior research artifacts, `P01–P65` product files/repository metadata. Source-ID line ranges such as `P01:44-58` resolve via that record's exact pinned file URL. `P64/P65` are metadata, not line-addressable product files.
+- Historical research references retain their cited commit and original paths at that commit; the current local copies live under [`archive/`](../archive/README.md). Research repository ownership is now `Axon-Enjin`; access and verification dates still describe the original research.
 - Methods/requests: named `Mxx` / `Rxx` references resolve to headings in the engineering/methods or request document. Historical combined forms (`RE-01/24/37`, `AC-01/02`) abbreviate IDs within the same prefix, not arithmetic or new IDs.
 - `source_ids` identifies cited supporting records; `direct_code_evidence` also includes prior artifact references where explicitly labeled. Not every reference in that field is executable code.
 
