@@ -14,6 +14,8 @@ Start here. **`research-final/` is the current research package.** The archive i
 
 Read only the documents relevant to the task after the overview. Use the [integration notes](research-final/INTEGRATION-NOTES.md) to understand documented corrections and relocation history.
 
+Current team research task: [Russel's five-aspect research and dataset-access assignment](research-final/RUSSEL-RESEARCH-TASKS.md). This extends the existing package and checks the evidence needed for the first property builder.
+
 ## Current direction
 
 Atlan Estate supports property development decisions, with an interactive builder progressing toward interconnected development simulation and, eventually, a comprehensive city simulation engine. The immediate research objective is a reproducible comparison of two reviewed concepts on one authorized property using surveyed geometry, applicable constraints, earthworks, reviewed quantities and costs, and explicit uncertainty. The existing product is not evidence of engineering approval or calibrated predictive accuracy.

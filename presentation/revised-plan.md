@@ -8,12 +8,12 @@ Revision focused on the research itself, proposed system design and the actual e
 Atlan Estate
 
 ### Visual
-Dark cover with original ATLAN wordmark and retained aerial context (no hypothetical proposals). Text: Research on property planning and simulation. Site evidence, engineering methods and development decisions. Credit Sentinel and OSM context. Include a clickable link to the current research branch of Axon-Enjin/atlan-estate-research.
+Dark cover with original ATLAN wordmark and retained aerial context (no hypothetical proposals). Text: Research on property planning and simulation. Site evidence, engineering methods and development decisions. Credit Sentinel and OSM context. Highlight the clickable Axon-Enjin/atlan-estate-research repository link with a light sage background.
 
 ### Notes
 Research completion report, sections 1 and 9; product vision in the research brief. Estate is the current direction; the earlier franchise and infrastructure research is historical context. The object of this presentation is the investigated evidence and the recommended analytical design. The system already has interactive editing and scenario comparison, which are reusable implementation foundations rather than the benchmark for the research phase.
 
-Research repository: https://github.com/Axon-Enjin/atlan-estate-research. Current research index: https://github.com/Axon-Enjin/atlan-estate-research/blob/research/estate-final-alignment/INDEX.md.
+Research repository: https://github.com/Axon-Enjin/atlan-estate-research. Current research index: https://github.com/Axon-Enjin/atlan-estate-research/blob/main/INDEX.md.
 
 ## Slide 02 | Research direction
 
@@ -412,33 +412,67 @@ Final research report section 1; pending research register; source register and 
 ## Slide 25 | Findings and actions
 
 ### Heading
+Research gaps across five aspects
+
+### Visual
+Native stacked horizontal bar chart of selected existing register requirements by aspect and research status. The chart counts linked requirements, not coverage percentages. Rows can overlap across aspects. Right panel shows Russel's three main research priorities, with combined environmental and economic follow-up.
+
+| Aspect | Open or deferred | Desk resolved |
+|---|---:|---:|
+| Behavioral | 6 | 0 |
+| Societal | 8 | 0 |
+| Environmental | 15 | 2 |
+| Ecological | 5 | 0 |
+| Economic | 6 | 0 |
+
+### Notes
+Counts are a new thematic crosswalk of the existing 44-row pending-research-register.csv, not a measured research completion score. Count each selected requirement at most once within an aspect; shared requirements can contribute to several aspects. Open or deferred includes partially resolved, blocked and deferred research statuses. Desk resolved refers only to the narrow desk-research questions in RE-03/04, not software or professional readiness.
+
+Behavioral: RE-21, RE-22, RE-34, RE-35, RE-36, X-05. Societal: RE-02, RE-21, RE-22, RE-24, RE-26, RE-27, RE-29, RE-34. Environmental: RE-03 through RE-16 and RE-26 through RE-28. Ecological: RE-06, RE-07, RE-17, RE-18, RE-25. Economic: RE-28, RE-31, RE-32, RE-33, RE-36, RE-38. This is a selected crosswalk of direct topics, rather than an exhaustive classification of all 44 rows; do not sum the counts to obtain unique requirements.
+
+Russel should prioritize behavioral observations, societal impacts and ecological outcomes that are poorly represented by existing contextual datasets. Specifically research travel and occupancy behavior and calibration; housing affordability and access to public services; habitats, biodiversity and ecological impact. Extend environmental and economic research where site measurements, local costs and validation remain unavailable. Deliver the five-aspect report, 20-capability analytics matrix and additional dataset register. See engineering-and-analytics-methods.md M09-M11 and the final research completion report for evidence boundaries.
+
+## Slide 26 | Findings and actions
+
+### Heading
 Research and project coordination
 
 ### Visual
-Dark conclusion, first of two assignment slides. Each owner has concrete tasks and an example of what to hand over.
+Dark conclusion. Three columns show each person's task and expected deliverable.
 
-| Owner | First tasks | Example deliverables |
+| Person | Task | Expected deliverable |
 |---|---|---|
-| Joshua · AI research lead | Define inputs, method and output for each analytic; Agree numerical checks with Geniel | Four method sheets and test cases; 100 m × 100 m × 1 m = 10,000 m³; 10 m³ × PHP 1,000/m³ = PHP 10,000 |
-| Russel · AI research assistant | Check coverage, source rights and acquisition routes; Draft requests for missing data | Source sheet: provider, dataset, coverage, rights, access and gap; Draft LRA, NAMRIA and PAGASA requests |
-| Yushin · Project manager | Set owners, deadlines and dependencies; Schedule evidence reviews; Record decisions and blockers | Tracker with owner, due date, dependency and status; Review agendas and meeting minutes |
+| Joshua · AI research lead | Define analytical methods and simulation calculations | Model specifications, formulas and validation examples |
+| Russel · AI research assistant | Research the five aspects and verify datasets | Research report, analytics matrix and dataset register |
+| Yushin · Project manager | Coordinate research and development | Task tracker with owners, deadlines and dependencies |
 
 ### Notes
-These are proposed next assignments, not completed work. Joshua produces four method sheets describing the evidence required, appropriate analytical method, units, expected result, limits and validation. The cut/fill and cost figures are the documented numerical fixtures in AC-05 and AC-06, not actual property quantities or local rates. Russel can shortlist and check the terms for candidate sources immediately; exact property coverage must wait for Jerico's authorized location. LRA, NAMRIA and PAGASA requests are drafts only, to send through approved channels after scope and permission are confirmed. Yushin maintains the shared tracker, records decisions and review outcomes, and coordinates dependencies and due dates with each owner.
+Joshua defines the methods, inputs, units, formulas and validation cases for analytical functions, working with Geniel on implementation. Russel owns the five-aspect research extension: behavioral, societal, environmental, ecological and economic. Produce a report, a 5 × 4 analytics matrix and a source register with coverage, availability and access requirements. Yushin coordinates tasks, deadlines, dependencies and reviews with the team. These are assignments for agreement, not completed work.
 
-## Slide 26 | Findings and actions
+## Slide 27 | Findings and actions
 
 ### Heading
 Development, design and business
 
 ### Visual
-Dark concluding assignment slide with concrete first tasks and example handoffs for the remaining three team members.
+Dark conclusion. Three columns show each person's task and expected deliverable. Jerico's stakeholder discussion is a separate handoff because he will not attend the research presentation.
 
-| Owner | First tasks | Example deliverables |
+| Person | Task | Expected deliverable |
 |---|---|---|
-| Geniel · Full-stack lead | Agree input and result contracts with Joshua; Keep unknown results explicit; Test A/B identity and reproducibility | Pull request with versioned evidence inputs; Tests for missing layers, reversed A/B and saved-result replay |
-| Troy · Design engineer | Wireframe evidence intake, site constraints and design comparison; Include missing-data and hold states | Three annotated screen designs; Example: missing survey notice and A/B cut/fill and cost comparison |
-| Jerico · Business lead | Confirm the stakeholder's intended use and decision; Secure authorized property evidence; Arrange licensed reviewers | Pilot brief with property, use and decision; Written data permission; Reviewer list and meeting notes |
+| Geniel · Full-stack lead | Extend the existing POC | Property data integration and scenario comparison |
+| Troy · Design engineer | Design property planning workflows | Figma designs for property setup, site analysis and development comparison |
+| Jerico · Business lead | Discuss the six stakeholder questions with real estate professionals | Confirmed pain points, desired simulation outputs, data availability and potential pilot property |
 
 ### Notes
-Jerico's scope and authorization are parallel prerequisites for the real-property work. He confirms the customer decision and obtains consent for one property, its use and the applicable documents; responsible survey, planning, civil/geotechnical, architecture and quantity-surveying professionals review the evidence and estimates. Stakeholder validation is not professional certification. Joshua and Geniel agree the calculation and data contract before integrating the model. Geniel may start with versioning, availability, scenario identity and replay fixtures without private records; use narrowly scoped software checks. Troy prepares workflow and interface examples using the agreed requirements rather than fabricating a real property or approved designs. The team reviews the designs and requirements together before associating actual documents or asserting feasibility. No restricted evidence enters shared storage before access and retention safeguards are in place.
+Geniel integrates property evidence and scenario comparison into the existing application, using agreed input and calculation contracts with Joshua. Real-property analysis depends on authorized evidence and professional review. Troy designs three workflows in Figma: property setup for boundaries, surveys and plans; site analysis for terrain, hazards, utilities and restrictions; and development comparison for two proposed layouts, earthworks, risks and costs. Show missing evidence explicitly.
+
+Jerico's separate stakeholder handoff consists of six informal meetup questions:
+
+1. How do you assess whether a property is worth developing?
+2. What's the biggest challenge you face during property planning?
+3. What data do you need, and which are hardest to obtain?
+4. What factors matter most when comparing development options?
+5. If Atlan could simulate a proposed development before construction, what results would you want to see?
+6. Would you be open to sharing sample documents or a property for us to test with?
+
+Record the answers and any potential pilot property. A stakeholder discussion does not establish data permission or professional approval.

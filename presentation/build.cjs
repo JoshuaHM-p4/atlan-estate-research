@@ -179,8 +179,9 @@ function rowItem(s,ic,title,desc,x,y,w) {
   const s=slide(1,'Cover');
   text(s,'Research on property planning\nand simulation',.65,3.42,5.20,1.00,{color:paper,fontSize:27});
   text(s,'Site evidence, engineering methods\nand development decisions',.65,5.15,5.12,.90,{color:lightMuted,fontSize:20});
-  text(s,'Research repository (current branch)',.65,6.19,5.2,.24,{fontSize:13,color:lightMuted});
-  text(s,'github.com/Axon-Enjin/atlan-estate-research',.65,6.51,5.25,.32,{fontSize:15,color:paper,hyperlink:{url:'https://github.com/Axon-Enjin/atlan-estate-research/tree/research/estate-final-alignment'}});
+  text(s,'Research repository',.65,6.19,5.2,.24,{fontSize:13,color:lightMuted});
+  rect(s,.65,6.48,5.32,.49,sage,sage,true);
+  text(s,'github.com/Axon-Enjin/atlan-estate-research',.81,6.52,5.0,.36,{fontSize:15,bold:true,color:ink,hyperlink:{url:'https://github.com/Axon-Enjin/atlan-estate-research'}});
   image(s,asset('web/public/marketing/context.png'),6.12,.82,6.57,6.57*460/600,'Capas geographic context from Sentinel and mapped OSM footprints');
   text(s,'Geographic context in Capas, Tarlac',6.12,6.01,6.57,.32,{color:paper,fontSize:16});
   text(s,'Contains modified Copernicus Sentinel data 2026\n© OpenStreetMap contributors (ODbL)',6.12,6.45,6.57,.48,{color:lightMuted,fontSize:12});
@@ -399,7 +400,28 @@ workflow(16,['utility','doc','chart','check','city']);
   const gaps=[['folder','Site evidence','Authorized property, survey, design and local costs'],['search','Engineering validation','Independent quantities and constraint review'],['pin','Customer workflow','Interviews and real project observation']];
   gaps.forEach(([ic,title,desc],i)=>rowItem(s,ic,title,desc,8.40,2.78+i*1.25,4.24));
 }
-// 25-26. Named work packages with examples that can be handed to the team.
+// 25. Count mapped research rows, not estimated coverage percentages.
+{
+  const s=slide(25), d=rows(25).slice(1).reverse();
+  s.addChart(pres.ChartType.bar,[
+    {name:'Open or deferred',labels:d.map(r=>r[0]),values:d.map(r=>Number(r[1]))},
+    {name:'Desk resolved',labels:d.map(r=>r[0]),values:d.map(r=>Number(r[2]))},
+  ],chartOptions(.65,1.83,7.20,4.77,'Linked research requirements',['809582','C9CBC0'],20,5,{
+    barDir:'bar',barGrouping:'stacked',barGapWidthPct:65,showLegend:true,legendPos:'b',legendFontSize:13,
+    legendFontFace:'+mn-lt',titleFontSize:18,catAxisLabelFontSize:15,dataLabelFontSize:14,
+    dataLabelPosition:'ctr',dataLabelFormatCode:'0;-0;;',layout:{x:.27,y:.14,w:.66,h:.67},
+  }));
+  text(s,'Selected register rows may overlap across aspects.',.75,6.69,7.12,.31,{fontSize:14,color:muted});
+  text(s,'Russel’s research priorities',8.18,1.82,4.48,.44,{fontFace:'+mj-lt',fontSize:29});
+  const gaps=[
+    ['network','Behavioral','Travel and occupancy behavior'],
+    ['home','Societal','Affordability and access to services'],
+    ['terrain','Ecological','Habitats, biodiversity and impact'],
+  ];
+  gaps.forEach(([ic,title,desc],i)=>rowItem(s,ic,title,desc,8.18,2.52+i*1.17,4.46));
+  text(s,'Environmental and economic research needs site evidence and validation.',8.18,6.20,4.42,.73,{fontSize:16,color:muted,valign:'top'});
+}
+// 26-27. Named work packages with examples that can be handed to the team.
 function teamAssignments(n) {
   const s=slide(n,'Conclusion');
   const [headers,...body]=rows(n);
@@ -416,8 +438,8 @@ function teamAssignments(n) {
     if(i<body.length-1)line(s,.65,y+rowH-.03,12.68,y+rowH-.03,C.accent5,false,.55);
   });
 }
-teamAssignments(25);
 teamAssignments(26);
+teamAssignments(27);
 
 (async () => {
   await pres.writeFile({fileName:out});
